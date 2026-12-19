@@ -1,0 +1,11 @@
+streamlit==1.68.0
+pandas
+numpy
+openpyxl
+xlrd
+kiwipiepy
+scikit-learn
+plotly
+wordcloud
+matplotlib
+networkx
